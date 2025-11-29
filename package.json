@@ -1,0 +1,27 @@
+{
+  "name": "giveaway-bot",
+  "version": "2.0.0",
+  "description": "Премиальный Discord бот для розыгрышей с красивым дизайном",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "bot",
+    "giveaway",
+    "розыгрыш"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
